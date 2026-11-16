@@ -207,7 +207,7 @@ ctrl_tab_behavior_setting = "activate_prev_next_tab"
 [session.working_directory_config]
 advanced_mode = true
 global = { custom_dir = "", mode = "previous_dir" }
-new_tab = { custom_dir = "", mode = "home_dir" }
+new_tab = { custom_dir = "", mode = "previous_dir" }
 new_window = { custom_dir = "", mode = "home_dir" }
 split_pane = { custom_dir = "", mode = "previous_dir" }
 
