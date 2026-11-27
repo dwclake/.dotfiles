@@ -173,6 +173,11 @@
 			"hard_tabs": false,
 			"tab_size": 4,
 		},
+		"PHP": {
+			"tab_size": 4,
+			"hard_tabs": true,
+			"format_on_save": "off",
+		},
 	},
 	"collaboration_panel": {
 		"dock": "right",
