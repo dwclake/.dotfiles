@@ -86,7 +86,7 @@
 	"hard_tabs": true,
 	"multi_cursor_modifier": "alt",
 	"icon_theme": "Colored Zed Icons Theme Dark",
-	"preferred_line_length": 90,
+	"preferred_line_length": 80,
 	"ui_font_weight": 410.0,
 	"buffer_font_weight": 410.0,
 	"project_panel": {
@@ -143,7 +143,7 @@
 				"enable_thinking": false,
 			},
 		],
-		"button": true,
+		"button": false,
 		"dock": "left",
 		"default_profile": "ask",
 		"default_model": {

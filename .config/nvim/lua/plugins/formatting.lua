@@ -8,7 +8,6 @@ return {
 						"--use-tabs",
 						"--tab-width",
 						"4",
-						-- add more here, e.g.:
 						"--trailing-comma",
 						"none",
 						"--single-quote",
@@ -19,5 +18,21 @@ return {
 				},
 			},
 		},
+	},
+	{
+		"stevearc/conform.nvim",
+		opts = function(_, opts)
+			opts.formatters_by_ft = opts.formatters_by_ft or {}
+			opts.formatters_by_ft.lua = nil
+			opts.formatters_by_ft.sh = nil
+		end,
+	},
+	{
+		"mason.nvim",
+		opts = function(_, opts)
+			opts.ensure_installed = vim.tbl_filter(function(tool)
+				return tool ~= "stylua" and tool ~= "shfmt"
+			end, opts.ensure_installed or {})
+		end,
 	},
 }
