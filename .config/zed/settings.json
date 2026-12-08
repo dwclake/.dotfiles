@@ -114,7 +114,7 @@
 		"show_other_hints": true,
 		"show_background": false,
 		"show_type_hints": true,
-		"enabled": false,
+		"enabled": true,
 		"toggle_on_modifiers_press": {
 			"platform": true,
 		},
