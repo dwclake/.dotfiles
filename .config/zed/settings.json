@@ -223,7 +223,7 @@
 	},
 	"restore_on_startup": "empty_tab",
 	"show_edit_predictions": true,
-	"theme": "Zed Legacy: Rosé Pine Moon",
+	"theme": "Zed Legacy: Rosé Pine",
 	"vim_mode": true,
 	"ui_font_size": 15.0,
 	"buffer_font_size": 16,
