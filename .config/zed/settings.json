@@ -7,7 +7,35 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu.
 {
-	"agent_servers": {
+	"disable_ai": false,
+ "proxy": "",
+ "semantic_tokens": "combined",
+ "markdown_preview": {
+  "open_markdown_files_in_preview": true
+ },
+ "completion_menu_item_kind": "symbol",
+ "soft_wrap_indent": "extra_one",
+ "vim": {
+  "cursor_shape": {
+   "insert": "bar"
+  }
+ },
+ "scrollbar": {
+  "show": "auto"
+ },
+ "which_key": {
+  "enabled": true
+ },
+ "cursor_shape": "block",
+ "cursor_animation": {
+  "enabled": true
+ },
+ "use_display_p3": true,
+ "ui_font_family": "Noto Serif Myanmar",
+ "default_open_behavior": "new_window",
+ "cli_default_open_behavior": "new_window",
+ "on_new_window": "readme",
+ "agent_servers": {
 		"claude-acp": {
 			"type": "registry",
 		},
@@ -37,8 +65,9 @@
 	"remove_trailing_whitespace_on_save": true,
 	"always_treat_brackets_as_autoclosed": false,
 	"indent_guides": {
-		"active_line_width": 4,
-		"line_width": 2,
+		"coloring": "indent_aware",
+  "active_line_width": 2,
+		"line_width": 1,
 	},
 	"show_signature_help_after_edits": false,
 	"search": {
@@ -83,12 +112,12 @@
 		"enabled": true,
 	},
 	"title_bar": {},
-	"hard_tabs": true,
+	"hard_tabs": false,
 	"multi_cursor_modifier": "alt",
 	"icon_theme": "Colored Zed Icons Theme Dark",
 	"preferred_line_length": 80,
-	"ui_font_weight": 410.0,
-	"buffer_font_weight": 410.0,
+	"ui_font_weight": 400.0,
+	"buffer_font_weight": 450.0,
 	"project_panel": {
 		"folder_indicator": "icon",
 		"dock": "right",
@@ -103,9 +132,10 @@
 	},
 	"redact_private_values": false,
 	"diagnostics": {
-		"include_warnings": false,
+		"include_warnings": true,
 		"inline": {
-			"enabled": true,
+			"padding": 2,
+   "enabled": true,
 		},
 	},
 	"inlay_hints": {
@@ -121,7 +151,7 @@
 	},
 	"use_on_type_format": false,
 	"soft_wrap": "prefer_line",
-	"auto_signature_help": false,
+	"auto_signature_help": true,
 	"edit_predictions": {
 		"provider": "copilot",
 		"mode": "subtle",
@@ -193,16 +223,16 @@
 	},
 	"restore_on_startup": "empty_tab",
 	"show_edit_predictions": true,
-	"theme": "Zed Legacy: Rosé Pine",
+	"theme": "Zed Legacy: Rosé Pine Moon",
 	"vim_mode": true,
-	"ui_font_size": 16,
+	"ui_font_size": 15.0,
 	"buffer_font_size": 16,
 	"buffer_line_height": "comfortable",
 	"buffer_font_family": "IntoneMono Nerd Font Mono",
 	"buffer_font_features": {
 		"calt": false,
 	},
-	"format_on_save": "on",
+	"format_on_save": "off",
 	"ensure_final_newline_on_save": true,
 	"git": {
 		"inline_blame": {
