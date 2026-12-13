@@ -31,7 +31,7 @@
   "enabled": true
  },
  "use_display_p3": true,
- "ui_font_family": "Noto Serif Myanmar",
+ "ui_font_family": "Anthropic Serif Text",
  "default_open_behavior": "new_window",
  "cli_default_open_behavior": "new_window",
  "on_new_window": "readme",
@@ -185,19 +185,21 @@
 	},
 	"languages": {
 		"TSX": {
-			"hard_tabs": true,
+			"hard_tabs": false,
 			"tab_size": 4,
 		},
 		"Zig": {
 			"show_edit_predictions": true,
+			"hard_tabs": false,
+			"tab_size": 4,
 		},
 		"TypeScript": {
 			"tab_size": 4,
-			"hard_tabs": true,
+			"hard_tabs": false,
 		},
 		"JavaScript": {
 			"tab_size": 4,
-			"hard_tabs": true,
+			"hard_tabs": false,
 		},
 		"Python": {
 			"hard_tabs": false,
@@ -205,7 +207,7 @@
 		},
 		"PHP": {
 			"tab_size": 4,
-			"hard_tabs": true,
+			"hard_tabs": false,
 			"format_on_save": "off",
 		},
 	},
