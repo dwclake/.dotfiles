@@ -1,7 +1,6 @@
 -- Servers Mason installs. mason-lspconfig enables every server Mason has installed.
 local ensure_installed = {
 	"clangd",
-	"gopls",
 	"ocamllsp",
 	"svelte",
 	"ts_ls",
