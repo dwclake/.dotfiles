@@ -31,7 +31,6 @@
         "enabled": true,
     },
     "use_display_p3": true,
-    "ui_font_family": "Anthropic Serif Text",
     "default_open_behavior": "new_window",
     "cli_default_open_behavior": "new_window",
     "on_new_window": "readme",
@@ -217,9 +216,6 @@
         "dock": "right",
         "button": false,
     },
-    "auto_update_extensions": {
-        "zig": true,
-    },
     "tabs": {
         "git_status": false,
         "show_diagnostics": "errors",
@@ -229,7 +225,7 @@
     "show_edit_predictions": true,
     "theme": "Zed Legacy: Rosé Pine",
     "vim_mode": true,
-    "ui_font_size": 15.0,
+    "ui_font_size": 16.0,
     "buffer_font_size": 16,
     "buffer_line_height": "comfortable",
     "buffer_font_family": "IntoneMono Nerd Font Mono",
