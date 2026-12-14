@@ -103,7 +103,7 @@
     },
     "zoomed_padding": true,
     "active_pane_modifiers": {
-        "border_size": 3.0,
+        "border_size": 0.0,
         "inactive_opacity": 0.8,
     },
     "use_system_window_tabs": false,
