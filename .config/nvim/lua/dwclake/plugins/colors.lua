@@ -33,6 +33,9 @@ return {
 					italic = false,
 					bold = false,
 				},
+				highlight_groups = {
+					LspInlayHint = { bg = "none" },
+				},
 			})
 			ColorMyPencils("rose-pine")
 		end,

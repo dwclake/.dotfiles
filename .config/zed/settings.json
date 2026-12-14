@@ -84,6 +84,16 @@
                 },
             },
         },
+        "ruka": {
+            "settings": {
+                "inlayHints": {
+                    "types": true,
+                    "parameterTypes": true,
+                    "patterns": true,
+                    "parameterNames": false
+                },
+            },
+        },
         "svelte-language-server": {
             "settings": {
                 "lint": {
@@ -145,7 +155,7 @@
         "show_other_hints": true,
         "show_background": false,
         "show_type_hints": true,
-        "enabled": true,
+        "enabled": false,
         "toggle_on_modifiers_press": {
             "platform": true,
         },
@@ -188,6 +198,11 @@
         "TSX": {
             "hard_tabs": false,
             "tab_size": 4,
+        },
+        "Ruka": {
+            "inlay_hints": {
+                "enabled": false
+            },
         },
         "Zig": {
             "show_edit_predictions": true,
