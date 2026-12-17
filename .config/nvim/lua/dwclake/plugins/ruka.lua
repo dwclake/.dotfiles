@@ -2,9 +2,6 @@ return {
 	{
 		"ruka-lang/ruka.nvim",
 		ft = "ruka",
-		build = function()
-			require("ruka").build()
-		end,
 		config = function()
 			require("ruka").setup({
 				inlay_hints = {

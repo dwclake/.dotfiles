@@ -84,8 +84,6 @@ export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
 export DEVKITPRO="/opt/devkitpro"
 export DEVKITARM="$DEVKITPRO/devkitARM"
 
-export PATH="/Users/dwclake/.ruka/bin:/Users/dwclake/.ruka/current/bin:$PATH"
-
 # bun completions
 [ -s "/Users/dwclake/.bun/_bun" ] && source "/Users/dwclake/.bun/_bun"
 
@@ -104,3 +102,6 @@ compinit
 # End of Docker CLI completions
 
 #export PATH="/opt/homebrew/opt/node@24/bin:$PATH"
+
+# Puts ruka on the PATH
+export PATH="$HOME/.ruka/current/bin:$PATH"
